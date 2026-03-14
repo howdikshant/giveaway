@@ -18,10 +18,10 @@ export default function HomeHeroStatic() {
             height={480}
             priority
             fetchPriority="high"
-            sizes="(max-width: 640px) 78vw, (max-width: 1024px) 62vw, 56vw"
-            className="h-24 w-auto sm:h-32 md:h-40 lg:h-52 xl:h-64"
+            sizes="(max-width: 640px) 85vw, (max-width: 1024px) 72vw, 64vw"
+            className="h-34 w-auto sm:h-40 md:h-48 lg:h-64 xl:h-80"
             style={{
-              filter: "drop-shadow(0 0 40px rgba(230, 81, 0, 0.3))",
+              filter: "drop-shadow(0 0 50px rgba(230, 81, 0, 0.35))",
             }}
           />
         </div>
